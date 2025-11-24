@@ -1,0 +1,24 @@
+{
+    "name": "college/timetable-system",
+    "description": "College Timetable Management System",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "vlucas/phpdotenv": "^5.3",
+        "phpmailer/phpmailer": "^6.5",
+        "firebase/php-jwt": "^5.4",
+        "monolog/monolog": "^2.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "College Timetable System",
+            "email": "admin@example.com"
+        }
+    ],
+    "minimum-stability": "stable"
+} 
